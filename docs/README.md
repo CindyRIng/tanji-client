@@ -1,7 +1,24 @@
 # 文档索引
 
-> 本目录存放 tanji-client 的需求、实测记录、接口规范、性能与部署文档。
+<p align="center">
+  <img src="assets/hero.jpg" alt="tanji-client" width="100%" />
+</p>
+
+> 本目录存放 tanji-client 的需求、实测记录、接口规范、性能、配置与部署文档。
 > 阅读顺序与维护约定如下。
+
+## 快速入口
+
+| 想做什么 | 先看 |
+| --- | --- |
+| 快速跑起来 | [项目 README](../README.md) |
+| 接入 REST / CLI / MCP | [06-接口规范](06-api-spec.md) |
+| 从零配置账号/环境 | [09-配置与环境](09-configuration.md) |
+| 部署、systemd、多账号 | [08-部署与常驻](08-deployment.md) |
+| 了解缓存/限频/性能 | [07-性能与缓存](07-performance-cache.md) |
+| 构造筛选条件 | [04-高级筛选清单](04-filter-catalog.md) |
+| 了解上游页面与接口 | [03-页面操作实录](03-page-operations.md) / [05-企业查询实录](05-enterprise-search.md) |
+| 追溯设计背景 | [01-需求文档](01-requirements.md) / [00-访谈记录](00-interview.md) / [02-接口草案](02-api-draft.md) |
 
 ## 推荐阅读顺序
 
@@ -31,9 +48,11 @@
 | [08-deployment](08-deployment.md) | 现行指南 | 部署以本文为准 |
 | [09-configuration](09-configuration.md) | 现行指南 | 配置/环境变量以本文为准 |
 
+> 视觉素材说明：[assets/README.md](assets/README.md)。
+
 ## 文档约定
 
-- 编号固定：00–05 为历史/实测，06–08 为现行规范；新增文档从 09 开始。
+- 编号固定：00–05 为历史/实测，06–09 为现行规范；新增文档从 10 开始。
 - 现行规范优先：接口字段、错误码、路由若与早期草案冲突，以 `06-api-spec.md` 和 `spec/openapi.json` 为准。
 - 代码同步：修改 API/schema 后运行 `npm run gen`，并同步 `06-api-spec.md` 的变更说明。
 - 脱敏：仓库内文档不包含账号密码、token、完整手机号、cookie、profile 或原始网络日志。
